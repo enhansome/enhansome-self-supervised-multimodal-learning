@@ -23,10 +23,10 @@
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
                     "last_commit": "2026-06-17T13:51:27Z",
-                    "open_issues": 360,
+                    "open_issues": 359,
                     "owner": "google-deepmind",
                     "repo": "deepmind-research",
-                    "stars": 15321,
+                    "stars": 15328,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T07:05:01.935Z"
@@ -359,7 +359,7 @@
                     "open_issues": 10,
                     "owner": "MohamedAfham",
                     "repo": "CrossPoint",
-                    "stars": 266,
+                    "stars": 267,
                     "topics": [
                       "3d-point-clouds",
                       "cross-modal-learning",
@@ -393,11 +393,11 @@
                     "id": 151619717,
                     "language": "Jupyter Notebook",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-30T23:25:38Z",
+                    "last_commit": "2026-12-02T11:08:00Z",
                     "open_issues": 2026,
                     "owner": "google-research",
                     "repo": "google-research",
-                    "stars": 39620,
+                    "stars": 39630,
                     "topics": [
                       "ai",
                       "machine-learning",
@@ -889,7 +889,7 @@
                     "open_issues": 691,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22251,
+                    "stars": 22254,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -1027,7 +1027,7 @@
                     "open_issues": 691,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22251,
+                    "stars": 22254,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -1168,7 +1168,7 @@
                     "open_issues": 1351,
                     "owner": "facebookresearch",
                     "repo": "fairseq",
-                    "stars": 32207,
+                    "stars": 32209,
                     "topics": [
                       "artificial-intelligence",
                       "python",
@@ -1554,7 +1554,7 @@
                     "open_issues": 61,
                     "owner": "dandelin",
                     "repo": "ViLT",
-                    "stars": 1537,
+                    "stars": 1538,
                     "topics": [
                       "vision-and-language"
                     ]
@@ -1617,7 +1617,7 @@
                     "open_issues": 691,
                     "owner": "microsoft",
                     "repo": "unilm",
-                    "stars": 22251,
+                    "stars": 22254,
                     "topics": [
                       "beit",
                       "beit-3",
@@ -3213,7 +3213,7 @@
                 "open_issues": 273,
                 "owner": "openai",
                 "repo": "CLIP",
-                "stars": 34686,
+                "stars": 34689,
                 "topics": [
                   "deep-learning",
                   "machine-learning"
@@ -3258,7 +3258,7 @@
                 "open_issues": 150,
                 "owner": "facebookresearch",
                 "repo": "mmf",
-                "stars": 5633,
+                "stars": 5634,
                 "topics": [
                   "captioning",
                   "deep-learning",
@@ -3290,7 +3290,7 @@
                 "open_issues": 4,
                 "owner": "clovaai",
                 "repo": "cord",
-                "stars": 499,
+                "stars": 500,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:01.935Z"
@@ -3364,7 +3364,7 @@
                 "open_issues": 37,
                 "owner": "openimages",
                 "repo": "dataset",
-                "stars": 4388,
+                "stars": 4389,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:01.935Z"
@@ -3806,7 +3806,7 @@
                 "open_issues": 360,
                 "owner": "CMU-Perceptual-Computing-Lab",
                 "repo": "openpose",
-                "stars": 34626,
+                "stars": 34630,
                 "topics": [
                   "caffe",
                   "computer-vision",
@@ -3904,7 +3904,7 @@
                 "open_issues": 36,
                 "owner": "nutonomy",
                 "repo": "nuscenes-devkit",
-                "stars": 2822,
+                "stars": 2823,
                 "topics": []
               },
               "first_seen": "2026-08-28T07:05:01.935Z"
@@ -3949,7 +3949,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T12:13:22.271Z",
+    "last_updated": "2026-12-02T18:30:09.660Z",
     "original_repository_info": {
       "archived": false,
       "description": "[T-PAMI] A curated list of self-supervised multimodal learning resources.",
